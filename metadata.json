@@ -1,0 +1,6 @@
+{
+  "name": "Chaturthi Pure Veg",
+  "description": "100% pure vegetarian family restaurant in Ravet, Pimpri-Chinchwad serving authentic Maharashtrian specialities, North Indian classics and Indo-Chinese favourites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
