@@ -19,6 +19,7 @@ export interface RestaurantConfig {
     order: string;
     dishPrefix: string;
   };
+  zomatoUrl: string;
   address: {
     line1: string;
     line2: string;
@@ -106,6 +107,8 @@ export const RESTAURANT_CONFIG: RestaurantConfig = {
       'Hello Chaturthi Pure Veg! I would like to place a takeaway order. Please share the ordering details.',
     dishPrefix: 'Hello Chaturthi Pure Veg! I would like to enquire about ',
   },
+
+  zomatoUrl: 'https://zomato.onelink.me/xqzv/274yzb54',
 
   address: {
     line1: 'Hotel Chaturthi Pure Veg, near Shell Petrol Pump',

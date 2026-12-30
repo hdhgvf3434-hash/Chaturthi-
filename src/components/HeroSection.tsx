@@ -1,4 +1,4 @@
-import { ArrowDownRight, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowDownRight, ExternalLink, MapPin, MessageCircle, UtensilsCrossed } from 'lucide-react';
 import { RESTAURANT_CONFIG, buildWhatsAppUrl } from '../config/restaurantConfig';
 import { PureVegIcon } from './PureVegIcon';
 import { ResilientImage } from './ResilientImage';
@@ -31,7 +31,7 @@ export function HeroSection() {
       />
 
       <div className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6 md:py-24 lg:px-8">
-        <div className="max-w-2xl animate-fade-rise">
+        <div className="max-w-4xl animate-fade-rise">
           {/* Subtle gold rule kicker */}
           <div className="mb-5 flex items-center gap-3 text-sm font-medium tracking-wide text-[#D6A94E]">
             <PureVegIcon className="h-3.5 w-3.5" />
@@ -39,7 +39,7 @@ export function HeroSection() {
           </div>
 
           <h1
-            className="font-serif font-semibold leading-[1.08] tracking-[-0.02em] text-[#FAF5EB]"
+            className="max-w-2xl font-serif font-semibold leading-[1.08] tracking-[-0.02em] text-[#FAF5EB]"
             style={{ fontSize: 'clamp(2.35rem, 5vw, 4rem)' }}
           >
             {RESTAURANT_CONFIG.hero.headline}
@@ -49,8 +49,8 @@ export function HeroSection() {
             {RESTAURANT_CONFIG.hero.supportingText}
           </p>
 
-          {/* Three requested CTA buttons with clear visual hierarchy */}
-          <div className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+          {/* Hero CTA buttons with Order on Zomato alongside WhatsApp and Directions */}
+          <div className="mt-8 flex flex-wrap items-center gap-3 sm:gap-3.5">
             <a
               href="#menu"
               className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-[#F4EBD8] px-6 py-2.5 text-sm font-semibold text-[#263D2D] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-white"
@@ -70,6 +70,18 @@ export function HeroSection() {
             </a>
 
             <a
+              href={RESTAURANT_CONFIG.zomatoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Order on Zomato (opens in a new tab)"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-md bg-[#CB202D] px-6 py-2.5 text-sm font-semibold text-white ring-1 ring-white/15 whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#AD1B26]"
+            >
+              <UtensilsCrossed className="h-4 w-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />
+              <span>Order on Zomato</span>
+              <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-85" strokeWidth={1.8} aria-hidden="true" />
+            </a>
+
+            <a
               href={RESTAURANT_CONFIG.maps.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -81,7 +93,7 @@ export function HeroSection() {
           </div>
 
           {/* Unboxed inline information strip */}
-          <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-[#D6A94E]/30 pt-5 text-sm font-medium text-[#F4EBD8]/90">
+          <div className="mt-10 flex max-w-2xl flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-[#D6A94E]/30 pt-5 text-sm font-medium text-[#F4EBD8]/90">
             {RESTAURANT_CONFIG.hero.infoStrip.map((item, idx) => (
               <span key={item} className="inline-flex items-center gap-3">
                 {idx > 0 && (
