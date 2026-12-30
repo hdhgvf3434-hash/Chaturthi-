@@ -87,7 +87,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
       { name: 'Aloo Wadi' },
       { name: 'Kothimbir Wadi' },
       { name: 'Akha Masoor' },
-      { name: 'Pitla' },
+      { name: 'Pitlaa' },
     ],
   },
   {
